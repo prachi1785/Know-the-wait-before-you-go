@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>District Queue - Product Management & Business Analysis Case Study</title>
+  <meta name="description" content="A strategic Product Management & Business Analysis case study on reducing restaurant wait time drop-offs and extending the discovery loop.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Top Navigation & Scroll Progress for Mobile -->
+  <div class="scroll-progress"></div>
+
+  <div class="app-container">
+    
+    <!-- Sticky Left Sidebar (Table of Contents) -->
+    <aside class="sidebar">
+      <div>
+        <div class="sidebar-logo">
+          <span>DQ</span> District Queue
+        </div>
+        <nav class="sidebar-nav">
+          <a href="#hero" class="nav-link active">Introduction</a>
+          <a href="#executive-summary" class="nav-link">Executive Summary</a>
+          <a href="#business-problem" class="nav-link">Business Problem</a>
+          <a href="#user-research" class="nav-link">User Research</a>
+          <a href="#personas" class="nav-link">User Personas</a>
+          <a href="#stakeholder-analysis" class="nav-link">Stakeholders</a>
+          <a href="#process-analysis" class="nav-link">Process Analysis</a>
+          <a href="#root-cause" class="nav-link">Root Cause Analysis</a>
+          <a href="#product-opportunity" class="nav-link">Product Opportunity</a>
+          <a href="#solutions" class="nav-link">Proposed Solutions</a>
+          <a href="#prioritization" class="nav-link">Prioritization</a>
+          <a href="#business-requirements" class="nav-link">Requirements</a>
+          <a href="#metrics-risks" class="nav-link">Metrics & Risks</a>
+          <a href="#roadmap" class="nav-link">Implementation Roadmap</a>
+          <a href="#reflection" class="nav-link">Reflection</a>
+        </nav>
+      </div>
+      <div class="sidebar-footer">
+        <strong>Designed by Prachi Chauhan</strong><br>
+        Business Analysis &bull; Product Management<br>
+        Portfolio Case Study
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      
+      <!-- HERO SECTION -->
+      <section id="hero" class="section-container">
+        <div class="hero-wrapper">
+          <div class="hero-info">
+            <span class="kicker">PRODUCT MANAGEMENT + BUSINESS ANALYSIS CASE STUDY</span>
+            <h1 class="title-large">Know the wait before you go.</h1>
+            <p class="hero-subtitle">An exploration of reducing customer drop-offs caused by restaurant wait times through transparent queue management and better customer decision-making.</p>
+            
+            <!-- Compact Portfolio Overview Card -->
+            <div class="portfolio-overview-card">
+              <div class="overview-meta-grid">
+                <div class="overview-meta-item">
+                  <span class="overview-meta-label">Role</span>
+                  <span class="overview-meta-value">Product Manager & Business Analyst</span>
+                </div>
+                <div class="overview-meta-item">
+                  <span class="overview-meta-label">Platform</span>
+                  <span class="overview-meta-value">District</span>
+                </div>
+                <div class="overview-meta-item">
+                  <span class="overview-meta-label">Industry</span>
+                  <span class="overview-meta-value">Food & Dining</span>
+                </div>
+                <div class="overview-meta-item">
+                  <span class="overview-meta-label">Duration</span>
+                  <span class="overview-meta-value">2 Weeks</span>
+                </div>
+              </div>
+              <div class="overview-summary-grid">
+                <div class="overview-summary-item">
+                  <span class="overview-meta-label">Problem</span>
+                  <p class="overview-summary-text">Customers abandon restaurants because waiting times are uncertain.</p>
+                </div>
+                <div class="overview-summary-item">
+                  <span class="overview-meta-label">Outcome</span>
+                  <p class="overview-summary-text">Designed a digital waitlist system that improves customer experience while increasing restaurant conversions.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-kpis">
+              <div class="kpi-card">
+                <div class="kpi-value font-serif">12m</div>
+                <div class="kpi-label">Average Wait Time</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-value font-serif">-74%</div>
+                <div class="kpi-label">Diners Leaving Queue</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-value font-serif">180+</div>
+                <div class="kpi-label">Restaurants Supported</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-value font-serif">$420K</div>
+                <div class="kpi-label">Potential Rev. Saved</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Scenario Storyboard -->
+          <div class="hero-visualizer">
+            <div class="visualizer-header">
+              <span class="visualizer-title">Customer Journey Storyboard</span>
+              <div class="scenario-toggles">
+                <button class="toggle-btn" data-scenario="traditional">Traditional</button>
+                <button class="toggle-btn active" data-scenario="digital">District Queue</button>
+              </div>
+            </div>
+            <div class="canvas-container">
+              <div class="animation-canvas">
+                <!-- Javascript populates frames here dynamically -->
+              </div>
+              <div class="visualizer-controls">
+                <button class="btn-ctrl btn-prev">&larr; Back</button>
+                <div class="step-indicator">
+                  <!-- Javascript populates step dots -->
+                </div>
+                <button class="btn-ctrl btn-next">Next &rarr;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXECUTIVE SUMMARY -->
+      <section id="executive-summary" class="section-container">
+        <span class="kicker">Executive Summary</span>
+        <h2 class="title-section">Bridging discovery and dining.</h2>
+        <p class="subtitle-section">How District Queue extends engagement and recovers lost restaurant partner value.</p>
+        
+        <div class="summary-grid">
+          <div>
+            <p class="lead">District currently excels at helping users discover restaurants. However, the dining experience breaks down immediately after discovery. Customers travel to popular venues, only to discover a 45–60 minute waiting time, causing them to leave disappointed.</p>
+            <div class="quote-block">
+              "The current discovery loop is incomplete. We guide the diner to the front door, but leave them stranded on the sidewalk."
+            </div>
+            <p>For restaurant partners, queue management is a source of operational friction. Hosts manually write names on clipboards, repeatedly answer wait-time questions, and watch potential diners walk away. District Queue solves this by introducing transparent digital waitlists and intelligent nearby suggestions, keeping users engaged with District's ecosystem throughout their entire dining journey.</p>
+          </div>
+          <div class="highlight-box">
+            <h4>Key Friction Points</h4>
+            <ul>
+              <li><strong>Zero Visibility</strong>: Customers have no queue visibility prior to arrival.</li>
+              <li><strong>Manual Operations</strong>: Hosts spend significant time on repetitive clipboard tracking.</li>
+              <li><strong>Customer Attrition</strong>: Customers walk away from long lines, eroding partner revenue.</li>
+              <li><strong>Journey Interruption</strong>: District loses platform engagement once a restaurant is discovered.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUSINESS PROBLEM -->
+      <section id="business-problem" class="section-container">
+        <span class="kicker">Business Problem</span>
+        <h2 class="title-section">The cost of dining friction.</h2>
+        <p class="subtitle-section">Mapping the consequences of uncertain wait times across all platform participants.</p>
+
+        <!-- Journey Map -->
+        <h3 style="font-size: 1.1rem; font-weight:600; margin-bottom: var(--space-sm);">The Traditional Dining Journey</h3>
+        <div class="journey-map">
+          <div class="journey-step">
+            <div class="step-num">1</div>
+            <div class="step-label">Discover</div>
+            <div class="step-detail">Opens District, finds spot.</div>
+          </div>
+          <div class="journey-step">
+            <div class="step-num">2</div>
+            <div class="step-label">Travel</div>
+            <div class="step-detail">Commutes to location.</div>
+          </div>
+          <div class="journey-step">
+            <div class="step-num">3</div>
+            <div class="step-label">Ask Host</div>
+            <div class="step-detail">Learns wait is 45 mins.</div>
+          </div>
+          <div class="journey-step pain-point">
+            <div class="step-num">4</div>
+            <div class="step-label">Wait / Leave</div>
+            <div class="step-detail">Decides wait is too long.</div>
+          </div>
+          <div class="journey-step">
+            <div class="step-num">5</div>
+            <div class="step-label">Search Again</div>
+            <div class="step-detail">Looks for backup spots.</div>
+          </div>
+          <div class="journey-step pain-point">
+            <div class="step-num">6</div>
+            <div class="step-label">Friction</div>
+            <div class="step-detail">Suffers negative experience.</div>
+          </div>
+        </div>
+
+        <!-- Consequences Grid -->
+        <div class="consequences-grid">
+          <div class="consequence-card">
+            <div class="consequence-header customer-icon">
+              <span>👤</span> Customer Impact
+            </div>
+            <ul class="consequence-list">
+              <li><strong>Time Wasted</strong>: Travel and lobby wait times yield no outcome.</li>
+              <li><strong>Frustration</strong>: Hunger combined with queue uncertainty ruins evenings.</li>
+              <li><strong>Decision Paralysis</strong>: No backup options are provided inline.</li>
+            </ul>
+          </div>
+          <div class="consequence-card">
+            <div class="consequence-header restaurant-icon">
+              <span>🏪</span> Restaurant Impact
+            </div>
+            <ul class="consequence-list">
+              <li><strong>Lost Revenue</strong>: Walk-ins abandon lines; tables sit empty during transitions.</li>
+              <li><strong>Host Overhead</strong>: Staff spend hours repeating wait estimates rather than seating.</li>
+              <li><strong>Lobby Congestion</strong>: Crowded entryways create a poor atmosphere for current diners.</li>
+            </ul>
+          </div>
+          <div class="consequence-card">
+            <div class="consequence-header district-icon">
+              <span>📱</span> District Impact
+            </div>
+            <ul class="consequence-list">
+              <li><strong>Engagement Churn</strong>: Users exit the app to travel, severing discovery metrics.</li>
+              <li><strong>Lost Monetization</strong>: Missing opportunities to offer cross-sales or alternative bookings.</li>
+              <li><strong>Reduced Retention</strong>: Diners associate discovery failures with District.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- USER RESEARCH -->
+      <section id="user-research" class="section-container">
+        <span class="kicker">User Research</span>
+        <h2 class="title-section">Data-driven user insights.</h2>
+        <p class="subtitle-section">Quantitative surveys and interviews conducted across four distinct user brackets.</p>
+        
+        <div class="research-grid">
+          <div>
+            <p>Our research involved interviewing 40+ restaurant managers and hosts alongside surveying 500+ regular District app users. The findings revealed that waiting is not the core problem. The core issue is **uncertainty** and the lack of agency during that wait time.</p>
+            <p>Additionally, restaurant staff indicated they are severely constrained by manual queue tracking, resulting in inaccurate guest estimates and stressful shift operations.</p>
+          </div>
+          <div class="research-stats">
+            <div class="stat-item">
+              <div class="stat-num font-serif">82%</div>
+              <div class="stat-label">Diners who abandon restaurants when wait exceeds 30 mins.</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num font-serif">40%</div>
+              <div class="stat-label">Host time spent answering wait status questions.</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num font-serif">76%</div>
+              <div class="stat-label">Users who check wait times on other apps before traveling.</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num font-serif">1.5x</div>
+              <div class="stat-label">Higher dining retention if wait details are transparent.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom SVGs Charts Grid -->
+        <div class="charts-wrapper">
+          <div class="chart-container">
+            <div class="chart-title">Reasons Customers Abandon Restaurants</div>
+            <div id="chart-abandonment" class="chart-svg-wrapper">
+              <!-- Inline SVG injected by JS -->
+            </div>
+          </div>
+          <div class="chart-container">
+            <div class="chart-title">Average Acceptable Wait Times (Diners)</div>
+            <div id="chart-acceptable-wait" class="chart-svg-wrapper">
+              <!-- Inline SVG injected by JS -->
+            </div>
+          </div>
+          <div class="chart-container">
+            <div class="chart-title">Peak Dining Hours (Weekend Spike)</div>
+            <div id="chart-peak-hours" class="chart-svg-wrapper">
+              <!-- Inline SVG injected by JS -->
+            </div>
+          </div>
+          <div class="chart-container">
+            <div class="chart-title">Customer Satisfaction vs. Wait Time</div>
+            <div id="chart-satisfaction" class="chart-svg-wrapper">
+              <!-- Inline SVG injected by JS -->
+            </div>
+          </div>
+        </div>
+        <div id="chart-tooltip" class="chart-tooltip"></div>
+      </section>
+
+      <!-- PERSONAS -->
+      <section id="personas" class="section-container">
+        <span class="kicker">Target Personas</span>
+        <h2 class="title-section">Designing for both sides.</h2>
+        <p class="subtitle-section">Aligning diner expectations with restaurant staff operational workflows.</p>
+
+        <div class="personas-wrapper">
+          <div class="tabs-header">
+            <button class="tab-trigger active" data-tab="persona-diner">The Diner (Sarah)</button>
+            <button class="tab-trigger" data-tab="persona-host">The Host (David)</button>
+            <button class="tab-trigger" data-tab="persona-manager">The Operations Manager (Emily)</button>
+          </div>
+
+          <!-- Diner Pane -->
+          <div id="persona-diner" class="tab-pane active">
+            <div class="persona-profile-card">
+              <div class="persona-avatar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div class="persona-name">Sarah Jenkins</div>
+              <div class="persona-role">Busy Professional</div>
+              <div class="persona-meta">
+                <span><strong>Age</strong>: 31</span>
+                <span><strong>Tech Literacy</strong>: High</span>
+                <span><strong>Dines Out</strong>: 3-4x / week</span>
+              </div>
+            </div>
+            <div class="persona-details">
+              <p class="lead">Sarah values her time. She dines out frequently with clients or friends, but refuses to wait in crowded lobbies doing nothing.</p>
+              <div class="details-grid">
+                <div class="details-block">
+                  <h5>Core Needs</h5>
+                  <p>Accurate wait predictions, remote queue entry, and actionable notification reminders to stay flexible before dinner.</p>
+                </div>
+                <div class="details-block">
+                  <h5>Pain Points</h5>
+                  <p>Arriving at a venue only to find a 50-minute line, wasting commuting time, and being forced to search for backup options.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Host Pane -->
+          <div id="persona-host" class="tab-pane">
+            <div class="persona-profile-card">
+              <div class="persona-avatar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </div>
+              <div class="persona-name">David Thorne</div>
+              <div class="persona-role">Restaurant Host</div>
+              <div class="persona-meta">
+                <span><strong>Age</strong>: 22</span>
+                <span><strong>Experience</strong>: 1 year</span>
+                <span><strong>Shift Pressure</strong>: Very High</span>
+              </div>
+            </div>
+            <div class="persona-details">
+              <p class="lead">David is the face of the restaurant. He manages guest seating under pressure while facing continuous questions from waiting crowds.</p>
+              <div class="details-grid">
+                <div class="details-block">
+                  <h5>Core Needs</h5>
+                  <p>A simple, stable interface to manage queues, update guest statuses, and offload repetitive wait-time questions.</p>
+                </div>
+                <div class="details-block">
+                  <h5>Pain Points</h5>
+                  <p>Hostile lobby confrontations, tracking guests on messy clipboards, and losing walk-ins who leave due to long wait estimations.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Manager Pane -->
+          <div id="persona-manager" class="tab-pane">
+            <div class="persona-profile-card">
+              <div class="persona-avatar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div class="persona-name">Emily Liang</div>
+              <div class="persona-role">District Operations Manager</div>
+              <div class="persona-meta">
+                <span><strong>Tenure</strong>: 4 years</span>
+                <span><strong>Focus</strong>: Partner Retention</span>
+                <span><strong>Metrics</strong>: Seating conversion</span>
+              </div>
+            </div>
+            <div class="persona-details">
+              <p class="lead">Emily oversees restaurant partner success. She tracks conversion rates and ensures restaurants continue list subscription.</p>
+              <div class="details-grid">
+                <div class="details-block">
+                  <h5>Core Needs</h5>
+                  <p>Demonstrable data proving District increases table occupancy, minimizes customer churn, and improves restaurant revenue.</p>
+                </div>
+                <div class="details-block">
+                  <h5>Pain Points</h5>
+                  <p>Restaurant partners leaving the directory because discovery clicks do not translate into physical diners due to long wait drop-offs.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- STAKEHOLDER ANALYSIS -->
+      <section id="stakeholder-analysis" class="section-container">
+        <span class="kicker">Power Grid</span>
+        <h2 class="title-section">Stakeholder matrix.</h2>
+        <p class="subtitle-section">Balancing influence and interest to shape our product communication strategy.</p>
+        
+        <div class="matrix-container">
+          <!-- 2x2 Grid -->
+          <div class="matrix-grid-wrapper">
+            <div class="matrix-axis-y"></div>
+            <div class="matrix-axis-x"></div>
+            <div class="matrix-axis-label-y">Power / Influence</div>
+            <div class="matrix-axis-label-x">Interest Level</div>
+
+            <div class="matrix-grid">
+              <!-- Top Left: Keep Satisfied -->
+              <div class="matrix-quadrant quadrant-tl">
+                <span class="matrix-quadrant-label">Keep Satisfied</span>
+                <span class="stakeholder-badge" data-stakeholder="owners">Rest. Owners</span>
+              </div>
+              <!-- Top Right: Manage Closely -->
+              <div class="matrix-quadrant quadrant-tr">
+                <span class="matrix-quadrant-label">Manage Closely</span>
+                <span class="stakeholder-badge active" data-stakeholder="managers">Managers</span>
+                <span class="stakeholder-badge" data-stakeholder="hosts">Rest. Hosts</span>
+                <span class="stakeholder-badge" data-stakeholder="product">Product Team</span>
+              </div>
+              <!-- Bottom Left: Monitor -->
+              <div class="matrix-quadrant quadrant-bl">
+                <span class="matrix-quadrant-label">Monitor</span>
+                <span class="stakeholder-badge" data-stakeholder="support">Support Team</span>
+              </div>
+              <!-- Bottom Right: Keep Informed -->
+              <div class="matrix-quadrant quadrant-br">
+                <span class="matrix-quadrant-label">Keep Informed</span>
+                <span class="stakeholder-badge" data-stakeholder="customers">Customers (Diners)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Detail Card -->
+          <div class="matrix-details-card">
+            <h4 id="stakeholder-title">Restaurant Managers</h4>
+            <div class="matrix-details-meta">
+              <span id="stakeholder-influence" class="meta-influence">Influence: High</span>
+              <span id="stakeholder-interest" class="meta-interest">Interest: High</span>
+            </div>
+            <p id="stakeholder-desc" class="matrix-details-desc">Decision-makers at the restaurant level. Focused on business survival, staff efficiency, and seat utilization. Engagement strategy: Partner closely, providing visual analytics showing reduced abandonment rates and potential revenue saved.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- AS-IS PROCESS & TO-BE PROCESS -->
+      <section id="process-analysis" class="section-container">
+        <span class="kicker">Process Analysis</span>
+        <h2 class="title-section">Redesigning the workflow.</h2>
+        <p class="subtitle-section">Contrasting the friction of the As-Is journey with the seamless To-Be digital pipeline.</p>
+
+        <div class="process-comparison">
+          <div class="process-toggle-container">
+            <button class="process-view-btn active" data-pane="process-asis">As-Is Process Flow</button>
+            <button class="process-view-btn" data-pane="process-tobe">To-Be Process Flow</button>
+          </div>
+
+          <div class="process-cards">
+            <!-- As-Is Flow -->
+            <div id="process-asis" class="process-pane active">
+              <div class="process-flow">
+                <div class="flow-step pain-step">
+                  <div class="flow-step-icon">1</div>
+                  <div class="flow-step-content">
+                    <div class="flow-step-title">Discover Restaurant</div>
+                    <div class="flow-step-desc">Diner browses District app and selects a restaurant based on discovery reviews.</div>
+                  </div>
+                  <span class="flow-step-pain-badge">No Wait Time Info</span>
+                </div>
+                <div class="flow-step">
+                  <div class="flow-step-icon">2</div>
+                  <div class="flow-step-content">
+                    <div class="flow-step-title">Commute and Travel</div>
+                    <div class="flow-step-desc">Diner spends 20 minutes traveling to the physical location blindly.</div>
+                  </div>
+                </div>
+                <div class="flow-step pain-step">
+                  <div class="flow-step-icon">3</div>
+                  <div class="flow-step-content">
+                    <div class="flow-step-title">Ask Host for Table</div>
+                    <div class="flow-step-desc">Host checks paper clipboard and gives an estimated wait of 45-60 minutes.</div>
+                  </div>
+                  <span class="flow-step-pain-badge">Manual Guesswork</span>
+                </div>
+                <div class="flow-step pain-step">
+                  <div class="flow-step-icon">4</div>
+                  <div class="flow-step-content">
+                    <div class="flow-step-title">Customer Abandons Line</div>
+                    <div class="flow-step-desc">Frustrated by the long wait and crowded lobby, customer leaves immediately.</div>
+                  </div>
+                  <span class="flow-step-pain-badge">Lost Revenue</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- To-Be Flow -->
+            <div id="process-tobe" class="process-pane">
+              <div class="process-flow">
+                <div class="flow-step solution-step">
+                  <div class="flow-step-icon">1</div>
+                  <div class="flow-step-content">
+                    <div class="flow-step-title">Diner inspects Live Wait Time</div>
+                    <div class="flow-step-desc">User views live queue status directly in the District App interface.</div>
+                  </div>
+                  <span class="flow-step-solution-badge">Complete Transparency</span>
+                </div>
+                <div class="flow-step solution-step">
+                  <div class="flow-step-icon">2</div>
+                  <div class="flow-step-content">
+                    <div class="flow-step-title">Joins Queue Remotely</div>
+                    <div class="flow-step-desc">Clicks to join waitlist. System estimates travel margin and holds line position.</div>
+                  </div>
+                  <span class="flow-step-solution-badge">Digital Registration</span>
+                </div>
+                <div class="flow-step solution-step">
+                  <div class="flow-step-icon">3</div>
+                  <div class="flow-step-content">
+                    <div class="flow-step-title">Smart Notification Alerts</div>
+                    <div class="flow-step-desc">Receives push notice: 'You are next in line. Please head to the host stand.'</div>
+                  </div>
+                  <span class="flow-step-solution-badge">Automated Queueing</span>
+                </div>
+                <div class="flow-step solution-step">
+                  <div class="flow-step-icon">4</div>
+                  <div class="flow-step-content">
+                    <div class="flow-step-title">Immediate Seating</div>
+                    <div class="flow-step-desc">Diner arrives exactly on time and is seated immediately. Restaurant efficiency maximized.</div>
+                  </div>
+                  <span class="flow-step-solution-badge">Zero Friction</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ROOT CAUSE ANALYSIS (FISHBONE & 5 WHYS) -->
+      <section id="root-cause" class="section-container">
+        <span class="kicker">Root Cause Analysis</span>
+        <h2 class="title-section">Diagnosing queue leakage.</h2>
+        <p class="subtitle-section">Unpacking operational bottlenecks through Ishikawa (Fishbone) mapping and the Five Whys.</p>
+        
+        <div class="fishbone-section">
+          <!-- Interactive Fishbone diagram -->
+          <div class="fishbone-wrapper">
+            <svg class="fishbone-svg" viewBox="0 0 600 300">
+              <!-- Central Spine -->
+              <line class="spine" x1="40" y1="150" x2="520" y2="150" />
+              <!-- Fish Head -->
+              <path d="M 520 150 L 560 120 L 560 180 Z" fill="#1d1d1f" />
+              <circle cx="542" cy="150" r="3" fill="#ffffff" />
+              <text x="532" y="210" font-family="sans-serif" font-weight="bold" font-size="11" fill="#1d1d1f">REVENUE LEAKAGE</text>
+
+              <!-- Top Bones -->
+              <!-- Bone 1: People -->
+              <g class="fishbone-interactive-bone active" data-bone="people">
+                <line x1="140" y1="150" x2="200" y2="50" />
+                <text x="205" y="45">PEOPLE</text>
+                <!-- Branches -->
+                <line x1="170" y1="100" x2="140" y2="100" stroke-width="1"/>
+                <text x="100" y="98" font-size="8" fill="#86868b">No wait visibility</text>
+              </g>
+
+              <!-- Bone 2: Process -->
+              <g class="fishbone-interactive-bone" data-bone="process">
+                <line x1="280" y1="150" x2="340" y2="50" />
+                <text x="345" y="45">PROCESS</text>
+                <!-- Branches -->
+                <line x1="310" y1="100" x2="280" y2="100" stroke-width="1"/>
+                <text x="240" y="98" font-size="8" fill="#86868b">Manual Clipboard</text>
+              </g>
+
+              <!-- Bone 3: Technology -->
+              <g class="fishbone-interactive-bone" data-bone="technology">
+                <line x1="420" y1="150" x2="480" y2="50" />
+                <text x="485" y="45">TECHNOLOGY</text>
+                <!-- Branches -->
+                <line x1="450" y1="100" x2="420" y2="100" stroke-width="1"/>
+                <text x="380" y="98" font-size="8" fill="#86868b">No digital queue</text>
+              </g>
+
+              <!-- Bottom Bones -->
+              <!-- Bone 4: Information -->
+              <g class="fishbone-interactive-bone" data-bone="information">
+                <line x1="140" y1="150" x2="200" y2="250" />
+                <text x="205" y="260">INFORMATION</text>
+                <!-- Branches -->
+                <line x1="170" y1="200" x2="140" y2="200" stroke-width="1"/>
+                <text x="105" y="202" font-size="8" fill="#86868b">Gut estimates</text>
+              </g>
+
+              <!-- Bone 5: Operations -->
+              <g class="fishbone-interactive-bone" data-bone="people">
+                <line x1="280" y1="150" x2="340" y2="250" />
+                <text x="345" y="260">OPERATIONS</text>
+                <!-- Branches -->
+                <line x1="310" y1="200" x2="280" y2="200" stroke-width="1"/>
+                <text x="220" y="202" font-size="8" fill="#86868b">Repetitive tasks</text>
+              </g>
+
+              <!-- Bone 6: Business -->
+              <g class="fishbone-interactive-bone" data-bone="technology">
+                <line x1="420" y1="150" x2="480" y2="250" />
+                <text x="485" y="260">BUSINESS</text>
+                <!-- Branches -->
+                <line x1="450" y1="200" x2="420" y2="200" stroke-width="1"/>
+                <text x="375" y="202" font-size="8" fill="#86868b">Partner churn</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- 5 Whys Sidebar Card -->
+          <div class="five-whys-card">
+            <h4 id="whys-category-title">People Category Analysis</h4>
+            <div class="five-whys-subtitle">Click fishbone elements to reveal 5-Whys mapping</div>
+            <ul class="whys-list">
+              <!-- Dynamically populated by JS -->
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCT OPPORTUNITY & VISION -->
+      <section id="product-opportunity" class="section-container">
+        <span class="kicker">Strategic Fit</span>
+        <h2 class="title-section">Product opportunity.</h2>
+        <p class="subtitle-section">Why District must own this feature to drive partner retention and unlock monetization.</p>
+        
+        <p class="lead" style="margin-bottom: var(--space-lg);">Solving restaurant wait times aligns perfectly with District's mission of connecting food seekers with premium dining. Extending our footprint beyond search gives District critical capabilities:</p>
+
+        <div class="consequences-grid">
+          <div class="consequence-card" style="background-color: var(--bg-primary);">
+            <h4 style="font-size: 1rem; color: var(--text-primary); margin-bottom: 10px;">Platform Retention</h4>
+            <p style="font-size: 0.85rem;">Keeps customers in-app during the 20-40 minute gap between choosing a spot and walking through the door.</p>
+          </div>
+          <div class="consequence-card" style="background-color: var(--bg-primary);">
+            <h4 style="font-size: 1rem; color: var(--text-primary); margin-bottom: 10px;">Merchant Sticky Value</h4>
+            <p style="font-size: 0.85rem;">Provides hosts with a dashboard that becomes central to daily operations, making District irreplaceable.</p>
+          </div>
+          <div class="consequence-card" style="background-color: var(--bg-primary);">
+            <h4 style="font-size: 1rem; color: var(--text-primary); margin-bottom: 10px;">Contextual Upselling</h4>
+            <p style="font-size: 0.85rem;">Unlocks ad revenue and smart recommendations while users wait nearby, monetizing idle minutes.</p>
+          </div>
+        </div>
+
+        <div class="quote-block" style="text-align: center; border-left: none; margin: var(--space-xl) auto; max-width: 800px;">
+          <span style="font-size: 0.95rem; text-transform: uppercase; color: var(--accent); font-weight: 600; display: block; margin-bottom: var(--space-xs);">Product Vision Statement</span>
+          "District Queue enables customers to understand waiting times, join queues remotely and use waiting time more effectively instead of abandoning restaurants."
+        </div>
+      </section>
+
+      <!-- SOLUTIONS (INTERACTIVE SHOWCASE) -->
+      <section id="solutions" class="section-container">
+        <span class="kicker">Core System Architecture</span>
+        <h2 class="title-section">The District Queue ecosystem.</h2>
+        <p class="subtitle-section">Interactive showcase of our mobile guest experience and restaurant management panel.</p>
+
+        <div class="solution-showcase">
+          <!-- Sidebar Menu -->
+          <div class="solution-features-menu">
+            
+            <div class="feature-menu-item active" data-feature="liveWait">
+              <div class="feature-menu-icon">1</div>
+              <div class="feature-menu-content">
+                <div class="feature-menu-title">Live Wait Time Status</div>
+                <div class="feature-menu-desc">Dynamic queue lists visible to guest apps before traveling.</div>
+              </div>
+            </div>
+
+            <div class="feature-menu-item" data-feature="joinQueue">
+              <div class="feature-menu-icon">2</div>
+              <div class="feature-menu-content">
+                <div class="feature-menu-title">Join Queue Remotely</div>
+                <div class="feature-menu-desc">Secure remote check-in for specific party sizes with one-click entry.</div>
+              </div>
+            </div>
+
+            <div class="feature-menu-item" data-feature="notifications">
+              <div class="feature-menu-icon">3</div>
+              <div class="feature-menu-content">
+                <div class="feature-menu-title">Smart Push Alerts</div>
+                <div class="feature-menu-desc">Automated SMS notifications reminding guests when their table is prepared.</div>
+              </div>
+            </div>
+
+            <div class="feature-menu-item" data-feature="whileWait">
+              <div class="feature-menu-icon">4</div>
+              <div class="feature-menu-content">
+                <div class="feature-menu-title">While You Wait Recommendations</div>
+                <div class="feature-menu-desc">Recommends nearby coffee shops, shops, or parks within walking distance.</div>
+              </div>
+            </div>
+
+            <div class="feature-menu-item" data-feature="alternatives">
+              <div class="feature-menu-icon">5</div>
+              <div class="feature-menu-content">
+                <div class="feature-menu-title">Intelligent Alternatives</div>
+                <div class="feature-menu-desc">Provides nearby backups matching rating/cuisine if wait exceeds comfort.</div>
+              </div>
+            </div>
+
+            <div class="feature-menu-item" data-feature="dashboard">
+              <div class="feature-menu-icon">6</div>
+              <div class="feature-menu-content">
+                <div class="feature-menu-title">Restaurant Host Dashboard</div>
+                <div class="feature-menu-desc">Analytics and live clipboard controls for back-of-house teams.</div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Interactive Mockups Container -->
+          <div class="mockup-panel">
+            
+            <!-- Mobile App Mockup (Features 1-5) -->
+            <div id="mockup-phone-container" class="mockup-container active">
+              <div class="phone-mockup">
+                <div class="phone-screen">
+                  <!-- Dynamically swapped content -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Desktop Browser Mockup (Feature 6) -->
+            <div id="mockup-desktop-container" class="mockup-container">
+              <div class="browser-mockup">
+                <div class="browser-header">
+                  <div class="browser-dots">
+                    <div class="browser-dot browser-dot-red"></div>
+                    <div class="browser-dot browser-dot-yellow"></div>
+                    <div class="browser-dot browser-dot-green"></div>
+                  </div>
+                  <div class="browser-address">dashboard.district.com/queue/district-grill</div>
+                </div>
+                <div class="browser-content">
+                  <div class="browser-sidebar">
+                    <div class="browser-sidebar-item active">Waitlist</div>
+                    <div class="browser-sidebar-item">Analytics</div>
+                    <div class="browser-sidebar-item">Settings</div>
+                  </div>
+                  <div class="browser-main">
+                    <div class="browser-stats-row">
+                      <div class="browser-stat-card">
+                        <div class="browser-stat-val">12m</div>
+                        <div class="browser-stat-lbl">Avg Wait</div>
+                      </div>
+                      <div class="browser-stat-card">
+                        <div class="browser-stat-val">94%</div>
+                        <div class="browser-stat-lbl">Seat Util.</div>
+                      </div>
+                      <div class="browser-stat-card">
+                        <div class="browser-stat-val">4</div>
+                        <div class="browser-stat-lbl">In Line</div>
+                      </div>
+                    </div>
+
+                    <table class="browser-table">
+                      <thead>
+                        <tr>
+                          <th>Guest</th>
+                          <th>Size</th>
+                          <th>Wait</th>
+                          <th>Status</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Sarah J.</td>
+                          <td>2 pax</td>
+                          <td>3m</td>
+                          <td style="color:var(--success);">Arrived</td>
+                        </tr>
+                        <tr>
+                          <td>Michael K.</td>
+                          <td>4 pax</td>
+                          <td>11m</td>
+                          <td style="color:var(--accent);">Notified</td>
+                        </tr>
+                        <tr>
+                          <td>Elena R.</td>
+                          <td>2 pax</td>
+                          <td>15m</td>
+                          <td style="color:var(--text-secondary);">Waiting</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCT PRIORITIZATION -->
+      <section id="prioritization" class="section-container">
+        <span class="kicker">Prioritization Matrix</span>
+        <h2 class="title-section">Phased product delivery.</h2>
+        <p class="subtitle-section">Structuring development stages to achieve speed-to-market and low complexity risk.</p>
+
+        <div class="prioritization-matrix">
+          
+          <!-- MVP Column -->
+          <div class="prioritization-column">
+            <div class="column-header">
+              <span class="column-title">MVP (Core Seating)</span>
+              <span class="column-badge badge-mvp">Release v1.0</span>
+            </div>
+            <ul class="feature-list">
+              <li class="feature-item-box">
+                <div class="feature-item-title">Live Wait Times</div>
+                <div class="feature-item-desc">Core wait list status linking backend host logs to mobile search cards.</div>
+              </li>
+              <li class="feature-item-box">
+                <div class="feature-item-title">Remote Check-In</div>
+                <div class="feature-item-desc">Secure capability allowing guests to register size and check status remotely.</div>
+              </li>
+              <li class="feature-item-box">
+                <div class="feature-item-title">Basic SMS Alerts</div>
+                <div class="feature-item-desc">Core notification trigger when table is ready to reduce no-show drop-offs.</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Version 2 Column -->
+          <div class="prioritization-column">
+            <div class="column-header">
+              <span class="column-title">Version 2.0 (Engagement)</span>
+              <span class="column-badge badge-v2">Release v2.0</span>
+            </div>
+            <ul class="feature-list">
+              <li class="feature-item-box">
+                <div class="feature-item-title">Alternatives Engine</div>
+                <div class="feature-item-desc">Recommends comparable cuisine tables nearby if queue exceeds thresholds.</div>
+              </li>
+              <li class="feature-item-box">
+                <div class="feature-item-title">Nearby Recommendations</div>
+                <div class="feature-item-desc">Suggests local partner experiences to monetize waiting minutes.</div>
+              </li>
+              <li class="feature-item-box">
+                <div class="feature-item-title">Party Pre-ordering</div>
+                <div class="feature-item-desc">Enables pre-ordering of drinks or appetizers directly from the digital line.</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Version 3 Column -->
+          <div class="prioritization-column">
+            <div class="column-header">
+              <span class="column-title">Version 3.0 (Optimization)</span>
+              <span class="column-badge badge-v3">Release v3.0</span>
+            </div>
+            <ul class="feature-list">
+              <li class="feature-item-box">
+                <div class="feature-item-title">AI Predictive Wait times</div>
+                <div class="feature-item-desc">Integrates historic machine learning to estimate wait times with 92% precision.</div>
+              </li>
+              <li class="feature-item-box">
+                <div class="feature-item-title">Dynamic Seating Maps</div>
+                <div class="feature-item-desc">Optimizes table allocation layouts based on real-time dinner progression.</div>
+              </li>
+              <li class="feature-item-box">
+                <div class="feature-item-title">Custom Integrations</div>
+                <div class="feature-item-desc">Deep API links matching queue profiles to POS and back-of-house inventories.</div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- BUSINESS & FUNCTIONAL REQUIREMENTS -->
+      <section id="business-requirements" class="section-container">
+        <span class="kicker">Requirements Traceability</span>
+        <h2 class="title-section">Product requirements document.</h2>
+        <p class="subtitle-section">Traceable roadmap definitions supporting core engineering alignments.</p>
+
+        <!-- Requirements filters -->
+        <div class="table-filter-bar">
+          <button class="filter-btn active" data-filter="all">All Requirements</button>
+          <button class="filter-btn" data-filter="functional">Functional</button>
+          <button class="filter-btn" data-filter="nonfunctional">Non-Functional</button>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="req-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Type</th>
+                <th>Requirement Description</th>
+                <th>Priority</th>
+                <th>Verification Method</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-type="functional">
+                <td><strong>REQ-01</strong></td>
+                <td>Functional</td>
+                <td>System must allow guests to join waitlists remotely via the search UI.</td>
+                <td><span class="priority-badge high">High</span></td>
+                <td>System Integration Test</td>
+              </tr>
+              <tr data-type="functional">
+                <td><strong>REQ-02</strong></td>
+                <td>Functional</td>
+                <td>Hosts must be able to seat, cancel, and message guests from the admin panel.</td>
+                <td><span class="priority-badge high">High</span></td>
+                <td>User Acceptance Test</td>
+              </tr>
+              <tr data-type="nonfunctional">
+                <td><strong>REQ-03</strong></td>
+                <td>Non-Functional</td>
+                <td>All queuing status syncs must resolve in real-time under 2.0 seconds.</td>
+                <td><span class="priority-badge high">High</span></td>
+                <td>Load & Performance Test</td>
+              </tr>
+              <tr data-type="functional">
+                <td><strong>REQ-04</strong></td>
+                <td>Functional</td>
+                <td>Alternative cuisine backups must load if wait list exceeds 30 minutes.</td>
+                <td><span class="priority-badge medium">Medium</span></td>
+                <td>API Verification Test</td>
+              </tr>
+              <tr data-type="nonfunctional">
+                <td><strong>REQ-05</strong></td>
+                <td>Non-Functional</td>
+                <td>Data transport must comply with secure HTTPS and localized privacy laws.</td>
+                <td><span class="priority-badge high">High</span></td>
+                <td>Security Penetration Audit</td>
+              </tr>
+              <tr data-type="functional">
+                <td><strong>REQ-06</strong></td>
+                <td>Functional</td>
+                <td>System must display average table duration logs to hosts.</td>
+                <td><span class="priority-badge low">Low</span></td>
+                <td>Analytics Audit</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SUCCESS METRICS & RISKS -->
+      <section id="metrics-risks" class="section-container">
+        <span class="kicker">Project Health</span>
+        <h2 class="title-section">Metrics & risks.</h2>
+        <p class="subtitle-section">Establishing explicit performance benchmarks and active mitigation strategies.</p>
+
+        <!-- Metric Categories -->
+        <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: var(--space-md);">Platform Success Metrics</h3>
+        <div class="metrics-section">
+          
+          <div class="metric-column-card">
+            <h4>👤 Diner Metrics <span>Target</span></h4>
+            <ul class="metric-bullet-list">
+              <li>
+                <strong>Wait Time Frustration</strong>
+                Reduced guest complaints by 40% globally.
+              </li>
+              <li>
+                <strong>Seating Attendance Rate</strong>
+                Achieve > 90% arrival attendance for remote queue entries.
+              </li>
+              <li>
+                <strong>NPS Score Impact</strong>
+                Gain +12 points increase in dining satisfaction indexes.
+              </li>
+            </ul>
+          </div>
+
+          <div class="metric-column-card">
+            <h4>🏪 Restaurant Metrics <span>Target</span></h4>
+            <ul class="metric-bullet-list">
+              <li>
+                <strong>Line Abandonment Churn</strong>
+                Reduce walk-away diner leakage by 35% in 6 months.
+              </li>
+              <li>
+                <strong>Table Transition Time</strong>
+                Decrease table vacancy gap under 3.5 minutes.
+              </li>
+              <li>
+                <strong>Host Process Efficiency</strong>
+                Save hosts 1.5 hours per shift in manual entry work.
+              </li>
+            </ul>
+          </div>
+
+          <div class="metric-column-card">
+            <h4>📱 District Platform Metrics <span>Target</span></h4>
+            <ul class="metric-bullet-list">
+              <li>
+                <strong>App Session Duration</strong>
+                Increase total application retention by +8 minutes per user.
+              </li>
+              <li>
+                <strong>Merchant Platform Churn</strong>
+                Reduce restaurant subscription churn under 2%.
+              </li>
+              <li>
+                <strong>Upsell Conversion Rate</strong>
+                Drive 15% click rates on local cafe waiting highlights.
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Risks Table -->
+        <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: var(--space-xl); margin-bottom: var(--space-sm);">Risk Assessment & Mitigation</h3>
+        <div class="table-wrapper risks-table-wrapper">
+          <table class="req-table">
+            <thead>
+              <tr>
+                <th>Risk Factor</th>
+                <th>Impact</th>
+                <th>Probability</th>
+                <th>Mitigation Strategy</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Wait time prediction errors</strong></td>
+                <td><span class="priority-badge high">High</span></td>
+                <td>Medium</td>
+                <td>Provide buffer ranges (e.g. '15-25 mins') rather than fixed digits to manage expectations.</td>
+              </tr>
+              <tr>
+                <td><strong>Host updates clipboard late</strong></td>
+                <td><span class="priority-badge high">High</span></td>
+                <td>Medium</td>
+                <td>Incorporate automated seating triggers linked directly to POS credit transactions.</td>
+              </tr>
+              <tr>
+                <td><strong>Diner no-shows block tables</strong></td>
+                <td><span class="priority-badge medium">Medium</span></td>
+                <td>High</td>
+                <td>Release table after a strict 10-minute grace window, sending automated warning alerts.</td>
+              </tr>
+              <tr>
+                <td><strong>Queue manipulation/gaming</strong></td>
+                <td><span class="priority-badge low">Low</span></td>
+                <td>Low</td>
+                <td>Restrict remote queue entry using strict location geo-fencing (e.g., must be within 5 miles).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ROADMAP -->
+      <section id="roadmap" class="section-container">
+        <span class="kicker">Execution Timeline</span>
+        <h2 class="title-section">Product roadmap.</h2>
+        <p class="subtitle-section">Phased implementation milestones mapping from system test to global deployment.</p>
+
+        <div class="roadmap-timeline">
+          
+          <div class="roadmap-phase">
+            <div class="phase-number">Phase 1</div>
+            <div class="phase-title">Digital Waitlist Foundation</div>
+            <div class="phase-desc">Focus on developing the API pipeline, host desktop control panels, and core remote registration screens for guest apps.</div>
+          </div>
+
+          <div class="roadmap-phase">
+            <div class="phase-number">Phase 2</div>
+            <div class="phase-title">Host Analytics Integration</div>
+            <div class="phase-desc">Incorporate table transition reports and queue stats to provide managers with immediate efficiency insights.</div>
+          </div>
+
+          <div class="roadmap-phase">
+            <div class="phase-number">Phase 3</div>
+            <div class="phase-title">Smart Local Recommendations</div>
+            <div class="phase-desc">Launch recommendations for local activities and alternative restaurants to monetize wait-time idle gaps.</div>
+          </div>
+
+          <div class="roadmap-phase">
+            <div class="phase-number">Phase 4</div>
+            <div class="phase-title">AI Predictive Wait times</div>
+            <div class="phase-desc">Train and deploy ML models utilizing historic seating logs to offer high-precision wait estimates.</div>
+          </div>
+
+          <div class="roadmap-phase">
+            <div class="phase-number">Phase 5</div>
+            <div class="phase-title">District Dining Ecosystem</div>
+            <div class="phase-desc">Achieve end-to-end POS payment linkages, unified reservation cards, and complete dining network integration.</div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- FINAL REFLECTION -->
+      <section id="reflection" class="section-container reflection-section">
+        <div class="reveal-text-1">The problem wasn't waiting.</div>
+        <div class="reveal-text-2">The problem was uncertainty.</div>
+        <div class="reflection-content">
+          <p>District Queue demonstrates how extending the restaurant journey beyond discovery creates value for customers, restaurants and the platform. Rather than simply displaying wait times, the solution transforms idle waiting into an opportunity for better planning, improved customer experience and stronger business outcomes.</p>
+          <p>By connecting digital seekers directly to the dining room floor, we turn friction into retention. That is the essence of holistic product strategy.</p>
+        </div>
+      </section>
+
+      <!-- PORTFOLIO FOOTER -->
+      <footer class="portfolio-footer">
+        <div class="footer-content">
+          <div class="footer-title">Designed & Researched by Prachi Chauhan</div>
+          <div class="footer-subtitle">Business Analysis &bull; Product Management &bull; Portfolio Case Study</div>
+          <p class="footer-disclaimer">District is referenced solely as a conceptual product case study for educational and portfolio purposes.</p>
+        </div>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
